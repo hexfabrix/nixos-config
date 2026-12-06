@@ -26,12 +26,23 @@
 
   i18n.defaultLocale = "en_US.UTF-8";
 
-  programs.gnupg.agent = {
-    enable = true;
-    enableSSHSupport = true;
+  programs = {
+    firefox.enable = true;
+    gnupg.agent = {
+      enable = true;
+      enableSSHSupport = true;
+    };
+    hyprland = {
+      enable = true;
+    };
   };
 
   services = {
+    displayManager = {
+      ly = {
+        enable = true;
+      };
+    };
     pipewire = {
       enable = true;
       pulse.enable = true;
@@ -46,6 +57,8 @@
     git
     tree
     fastfetch
+    kitty
+    rofi
   ];
 
   nix.settings = {
