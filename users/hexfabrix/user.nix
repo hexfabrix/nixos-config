@@ -1,12 +1,16 @@
 {
+  username,
   ...
 }:
 
 {
-  users.users.hexfabrix = {
+
+  users.users.${username} = {
     isNormalUser = true;
+    home = "/home/${username}";
     extraGroups = [
       "wheel"
     ];
   };
+
 }
