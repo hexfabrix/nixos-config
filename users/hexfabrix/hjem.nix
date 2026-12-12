@@ -1,9 +1,13 @@
-{
+args@{
   username,
   ...
 }:
 
 {
+
+  imports = [
+    (import ../../dotfiles args)
+  ];
 
   hjem = {
     clobberByDefault = true;
